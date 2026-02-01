@@ -1,0 +1,79 @@
+import React from 'react';
+import { View, Text, StyleSheet, ScrollView } from 'react-native';
+
+export default function App() {
+  return (
+    <ScrollView>
+      <View style={styles.header}>
+        <Text style={styles.headerText}>My Profile</Text>
+      </View>
+
+      <View style={styles.infoRow}>
+        <View style={styles.infoBox}>
+          <Text>รหัสนักศึกษา</Text>
+          <Text>66112349</Text>
+        </View>
+        <View style={styles.infoBox}>
+          <Text>คณะ</Text>
+          <Text>วิศวะ</Text>
+        </View>
+        <View style={styles.infoBox}>
+          <Text>สาขา</Text>
+          <Text>คอมพิวเตอร์</Text>
+        </View>
+      </View>
+
+      <View style={styles.content}>
+        <Text style={styles.sectionTitle}>ข้อมูลส่วนตัว</Text>
+        <Text>ชื่อ: ธนภัทร ตาบุตรศรี</Text>
+
+        <Text style={styles.sectionTitle}>การศึกษา</Text>
+        <Text>มหาวิทยาลัยธุรกิจบัณฑิตย์</Text>
+
+        <Text style={styles.sectionTitle}>ที่อยู่</Text>
+        <Text>กรุงเทพมหานคร</Text>
+
+        <Text style={styles.sectionTitle}>สิ่งที่ชอบ</Text>
+        <Text>- อ่านหนังสือ</Text>
+
+        <Text style={styles.sectionTitle}>สิ่งที่ไม่ชอบ</Text>
+        <Text>- บัค</Text>
+      </View>
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  header: {
+    backgroundColor: '#2c3e50',
+    height: 100,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderRadius: 10,
+    margin: 10,
+  },
+  headerText: {
+    color: '#fff',
+    fontSize: 20,
+    fontWeight: 'bold',
+  },
+  infoRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    marginVertical: 10,
+  },
+  infoBox: {
+    backgroundColor: '#f39c12',
+    padding: 10,
+    borderRadius: 8,
+    width: '30%',
+    alignItems: 'center',
+  },
+  content: {
+    padding: 10,
+  },
+  sectionTitle: {
+    fontWeight: 'bold',
+    marginTop: 10,
+  },
+});
